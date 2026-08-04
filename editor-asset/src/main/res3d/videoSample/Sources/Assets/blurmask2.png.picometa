@@ -1,0 +1,25 @@
+{
+    "authoredConfig": true,
+    "textureConverter": {
+        "anisotropy": 1,
+        "col": 1,
+        "compressionQuality": 0,
+        "cubemapMode": 0,
+        "generateMipmap": true,
+        "maxSize": 32,
+        "mipmapMode": 0,
+        "resizeFilter": 2,
+        "row": 1,
+        "samplesPerPixel": 1024,
+        "sourceColorSpace": 1,
+        "targetColorSpace": 257,
+        "textureFilterMode": 3,
+        "textureFormat": 80,
+        "textureShape": 0,
+        "textureType": 0,
+        "textureWrapMode": 1
+    },
+    "textureMemorySize": 832,
+    "textureRawHeight": 32,
+    "textureRawWidth": 32
+}
